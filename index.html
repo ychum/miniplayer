@@ -3,23 +3,42 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>BGM</title>
+<title>Magic Sword BGM</title>
 <style>
-html,body{margin:0;background:transparent;font:13px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-body{padding:10px}
-.box{max-width:320px;padding:10px 12px;border-radius:16px;background:rgba(255,255,255,.78);border:1px solid rgba(0,0,0,.06);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-.tt{margin:0 0 8px;color:#111827;font-weight:600}
-audio{width:100%;height:32px;display:block}
-@media (prefers-color-scheme:dark){
-.box{background:rgba(24,24,27,.72);border-color:rgba(255,255,255,.08)}
-.tt{color:#f3f4f6}
+html,body{
+  margin:0;
+  width:100%;
+  height:100%;
+  background:#5A2818;
+  overflow:hidden;
+  font:12px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+}
+body{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.wrap{
+  width:260px;
+  text-align:center;
+}
+.tip{
+  margin:0 0 8px;
+  color:#f6e7dc;
+  letter-spacing:.08em;
+}
+audio{
+  width:100%;
+  height:32px;
+  display:block;
+  border-radius:8px;
 }
 </style>
 </head>
 <body>
-  <div class="box">
-    <p class="tt">Background Music</p>
-    <audio controls autoplay loop preload="auto">
+  <div class="wrap">
+    <p class="tip">取消静音进入魔剑世界</p>
+    <audio controls autoplay muted loop preload="auto">
       <source src="https://raw.githubusercontent.com/ychum/NeoSB/main/public/bgm/03.soundsofthenkothwaste.mp3" type="audio/mpeg">
     </audio>
   </div>
